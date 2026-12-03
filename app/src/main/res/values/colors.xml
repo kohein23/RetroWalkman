@@ -1,0 +1,9 @@
+<resources>
+    <color name="silver">#D8DADF</color>
+    <color name="blue">#1D4E89</color>
+    <color name="chrome">#8E9299</color>
+    <color name="lcd">#9BA899</color>
+    <color name="lcd_ink">#1B241B</color>
+    <color name="orange">#FF5722</color>
+    <color name="dark">#24262B</color>
+</resources>

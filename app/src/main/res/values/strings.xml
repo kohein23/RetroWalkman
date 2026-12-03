@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Retro Walkman</string>
+    <string name="brand">RETRO WALKMAN</string>
+    <string name="model">STEREO CASSETTE PLAYER</string>
+    <string name="play">▶\nPLAY</string>
+    <string name="pause">❚❚\nPAUSE</string>
+    <string name="stop">■\nSTOP</string>
+    <string name="rew">◀◀\nREW</string>
+    <string name="ff">▶▶\nFF</string>
+    <string name="prev">PREV</string>
+    <string name="next">NEXT</string>
+    <string name="shuffle">SHUF</string>
+    <string name="repeat_off">RPT OFF</string>
+    <string name="repeat_all">RPT ALL</string>
+    <string name="repeat_one">RPT ONE</string>
+    <string name="library">LIBRARY</string>
+    <string name="folders">FOLDERS</string>
+    <string name="playlists">PLAYLISTS</string>
+    <string name="eq">EQ</string>
+    <string name="search">Search songs…</string>
+    <string name="new_playlist">+ NEW PLAYLIST</string>
+    <string name="mega_bass">MEGA BASS</string>
+    <string name="bass_boost">BASS BOOST</string>
+    <string name="reset_eq">FLAT</string>
+    <string name="volume">VOLUME</string>
+    <string name="no_tape">NO TAPE — SELECT A SONG</string>
+    <string name="time_zero">00:00 / 00:00</string>
+</resources>

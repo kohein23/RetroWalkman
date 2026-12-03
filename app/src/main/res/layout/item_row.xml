@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:background="?android:attr/selectableItemBackground" android:paddingHorizontal="4dp" android:paddingVertical="7dp">
+    <TextView android:id="@+id/rowTitle" style="@style/Lcd" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:ellipsize="end" android:textSize="13sp" />
+    <TextView android:id="@+id/rowSub" style="@style/Lcd" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:ellipsize="end" android:textSize="10sp" android:textStyle="normal" />
+</LinearLayout>
